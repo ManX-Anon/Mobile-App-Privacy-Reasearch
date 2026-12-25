@@ -1,18 +1,26 @@
 # Sample Selection Criteria
 
-- Platform: Android (Google Play, region: India)
+- Platform: Android (Google Play, global)
 - Categories (4): Social, Finance, Games, Education
 - Apps per category: 5
-- Inclusion: top downloads in category, free, >= 10M+ installs, not pre-installed OEM apps
-- Exclusion: apps requiring paid subscription or real KYC to open; apps requiring mandatory account login to reach the main screen
+- Inclusion: top downloads/usage in category, free, >= 10M+ installs, not pre-installed OEM apps
+- Exclusion: apps requiring paid subscription or real KYC to open (Finance only).
+  Social apps are exempt from login-wall exclusion: mandatory account creation is a
+  category property, recorded per app in notes.
 - Date sample was drawn: 02/11/2026
-- Source of ranking: per-category chart source, recorded per app (AppTweak for Finance,
-  42matters for Social, Sensor Tower via Tech2 for Games, AppstoreSpy for Education).
-  Chart snapshot date recorded per app in the `notes` column.
+- Source of ranking:
+  - Social: global MAU (Statista / Buffer / company disclosures) + Google Play install band
+  - Finance: AppTweak India finance May25-Apr26
+  - Games: Sensor Tower Q1 2026 India (via Tech2)
+  - Education: AppstoreSpy Play India top-free education (Oct 2026)
+
+## Social category sampling rule
+Social sample is drawn from globally most popular social platforms by MAU, not from
+a single-country chart. This avoids single-developer concentration (Meta) and
+regional bias. One app per developer where possible.
 
 ## Known limitations
-- Social category: all five apps are Meta-owned; results describe one developer, not the category.
-- Finance category: all top-ranked Indian finance apps require UPI registration or
-  bank/KYC binding to reach the home screen. This conflicts with the exclusion rule;
-  the conflict is recorded as a limitation rather than resolved.
-- Ranking sources differ by category and some snapshots are undated; see `notes` per app.
+- Social: all apps require account login; recorded as category property, not exclusion.
+- Finance: all top-ranked Indian finance apps require UPI/KYC binding; conflict with
+  exclusion rule recorded as limitation.
+- Ranking sources differ by category; snapshot dates recorded per app in notes.
