@@ -24,3 +24,5 @@ regional bias. One app per developer where possible.
 - Finance: all top-ranked Indian finance apps require UPI/KYC binding; conflict with
   exclusion rule recorded as limitation.
 - Ranking sources differ by category; snapshot dates recorded per app in notes.
+- Replacement rule: if an app fails inclusion during verification, it is replaced by the
+  next-ranked qualifying app in its category; the sample size stays at 5 per category.
